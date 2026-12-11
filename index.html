@@ -126,9 +126,10 @@
               <p class="project-stack">Python, OpenAI, scikit-learn, Streamlit</p>
               <p class="project-description">
                 Designed a 100-point business reliability score that weights review sentiment
-                by reviewer credibility and recency. I divide the mean of those weighted scores by
-                λ and scale the result to a maximum of 55 points. Using λ as a benchmark sets the
-                threshold for full points so the score can distinguish businesses without capping too early.
+                by reviewer credibility and recency. I use a benchmark called lambda (λ), the average
+                weighted sentiment score I’d expect from a typical legitimate business. I divide each
+                business’s weighted average by that benchmark to calculate its share of the 55 review
+                points. A business earns full review points when its average reaches the benchmark.
                 An anomaly agent flags monthly review counts above μ + 2σ, looks for clusters of
                 low-credibility reviewers, and spots near-duplicates with TF-IDF cosine similarity.
               </p>
