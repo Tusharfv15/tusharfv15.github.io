@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Tushar Parsai | Software Engineer</title>
+    <meta name="author" content="Tushar Parsai">
+    <meta name="description" content="Tushar Parsai is a software engineer in Bengaluru working across backend development, distributed systems, and applied AI.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Tushar Parsai | Software Engineer">
+    <meta property="og:description" content="Backend development, distributed systems, and applied AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tusharfv15.github.io/">
+    <meta property="og:image" content="https://tusharfv15.github.io/images/portrait.webp">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://tusharfv15.github.io/">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio" id="about">
+        <div class="bio-text">
+          <h1 class="name">Tushar Parsai</h1>
+          <p>
+            I’m a software engineer in Bengaluru working across backend development,
+            distributed systems, and applied AI. I design APIs, build data pipelines
+            and shared infrastructure, and deploy and evaluate AI systems.
+          </p>
+          <p>
+            At <a href="#pice">Pice</a>, I work on fintech infrastructure and
+            conversational AI. I previously built AI systems at
+            <a href="#bosch">Bosch</a> and <a href="#newtuple">Newtuple</a>.
+            I studied computer science at IIIT Pune.
+          </p>
+
+          <nav class="bio-links" id="contact" aria-label="Contact and profiles">
+            <ul>
+              <li><a href="mailto:parsaitushar@gmail.com">Email</a></li>
+              <li><a href="https://github.com/Tusharfv15">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/tushar-parsai-76a292253">LinkedIn</a></li>
+              <li><a href="https://leetcode.com/u/___Tushar___/">LeetCode</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <img class="portrait" src="images/portrait.webp" width="480" height="480"
+          alt="Tushar Parsai" fetchpriority="high">
+      </header>
+
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <ul class="entry-list">
+          <li class="entry experience-entry" id="pice">
+            <div class="experience-details">
+              <h3>Pice</h3>
+              <p class="role">Software Engineer I, Backend &amp; AI</p>
+            </div>
+            <p class="entry-meta">
+              May 2026 – present
+              <span class="entry-location">Bengaluru, India</span>
+            </p>
+            <p class="experience-description">
+              Built an AWS SES and SQS pipeline that ingests daily lender reports and
+              streams events to ClickHouse via Kafka. Developed a distributed rate-limiting
+              library adopted across internal microservices using Spring Boot, Redis, and
+              Lua. Designed a LangGraph evaluation engine for a conversational voice ledger.
+            </p>
+          </li>
+          <li class="entry experience-entry" id="bosch">
+            <div class="experience-details">
+              <h3>Bosch Global Software Technologies</h3>
+              <p class="role">AI Software Engineering Intern</p>
+            </div>
+            <p class="entry-meta">
+              Jul – Dec 2025
+              <span class="entry-location">Bengaluru, India</span>
+            </p>
+            <p class="experience-description">
+              Built a multi-agent system for semiconductor process analysis with LangGraph
+              and fine-tuned Llama 3, reaching a 72% weighted execution score. Added
+              checkpointing so workflows could pause for human feedback and resume.
+            </p>
+          </li>
+          <li class="entry experience-entry" id="newtuple">
+            <div class="experience-details">
+              <h3>Newtuple Technologies</h3>
+              <p class="role">Generative AI Intern</p>
+            </div>
+            <p class="entry-meta">
+              Dec 2024 – Feb 2025
+              <span class="entry-location">Pune, India</span>
+            </p>
+            <p class="experience-description">
+              Built and benchmarked pipelines that convert proprietary PDFs into structured
+              tables, improving extraction accuracy by 25%. Compared Opik, Phoenix, and
+              Langfuse for LLM tracing and evaluation.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <ul class="entry-list">
+          <li class="entry project-entry">
+            <img class="project-image" src="images/resnet.webp" width="480" height="320"
+              alt="" loading="lazy" decoding="async">
+            <div>
+              <h3><a href="https://github.com/Tusharfv15/resnet-audio-visualizer-frontend">ResNet Audio Classifier</a></h3>
+              <p class="project-stack">PyTorch, TypeScript, FastAPI, TensorBoard</p>
+              <p class="project-description">
+                Trained a ResNet audio classifier in PyTorch to 83.75% accuracy on ESC-50.
+                Deployed FastAPI inference on Modal GPUs and built a TypeScript dashboard
+                for visualizing model activations.
+              </p>
+            </div>
+          </li>
+          <li class="entry project-entry">
+            <img class="project-image" src="images/business-reliability.webp" width="480" height="320"
+              alt="" loading="lazy" decoding="async">
+            <div>
+              <h3><a href="https://github.com/Tusharfv15/brs-scoring-pipeline-with-anomaly-detection">Business Reliability Scoring</a></h3>
+              <p class="project-stack">Python, OpenAI, scikit-learn, Streamlit</p>
+              <p class="project-description">
+                Built a pipeline that scores small businesses on a 100-point scale using
+                Google Places and review signals. A tool-calling agent flags review spikes,
+                suspicious reviewer clusters, and near-duplicate text.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="entry experience-entry">
+          <div class="experience-details">
+            <h3>Indian Institute of Information Technology, Pune</h3>
+            <p class="role">B.Tech in Computer Science · CGPA 8.23</p>
+          </div>
+          <p class="entry-meta">2022–2026</p>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Skills</h2>
+        <dl class="skills-list">
+          <div>
+            <dt>Languages</dt>
+            <dd>Java, Python, TypeScript, JavaScript, SQL, C, C++</dd>
+          </div>
+          <div>
+            <dt>Backend &amp; data</dt>
+            <dd>Spring Boot, FastAPI, Redis, Kafka, AWS SES and SQS, ClickHouse, PostgreSQL, DynamoDB</dd>
+          </div>
+          <div>
+            <dt>Applied AI</dt>
+            <dd>LangGraph, LangChain, PyTorch, scikit-learn</dd>
+          </div>
+        </dl>
+      </section>
+
+      <footer class="credit">
+        Layout adapted from <a href="https://jonbarron.info/">Jon Barron</a>.
+      </footer>
+    </main>
+  </body>
+</html>
