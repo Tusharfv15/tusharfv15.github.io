@@ -125,9 +125,11 @@
               <h3><a href="https://github.com/Tusharfv15/brs-scoring-pipeline-with-anomaly-detection">Business Reliability Scoring</a></h3>
               <p class="project-stack">Python, OpenAI, scikit-learn, Streamlit</p>
               <p class="project-description">
-                Built a pipeline that scores small businesses on a 100-point scale using
-                Google Places and review signals. A tool-calling agent flags review spikes,
-                suspicious reviewer clusters, and near-duplicate text.
+                Designed a 100-point business reliability score that weights review sentiment
+                by reviewer credibility and recency. I chose λ = 0.5 to normalize the mean review
+                score after testing how values from 0.1 to 1.0 affected saturation at the 55-point cap.
+                An anomaly agent flags monthly review counts above μ + 2σ, looks for clusters of
+                low-credibility reviewers, and spots near-duplicates with TF-IDF cosine similarity.
               </p>
             </div>
           </li>
