@@ -205,6 +205,10 @@ section > h2 {
   grid-area: description;
 }
 
+.experience-description p + p {
+  margin-top: 6px;
+}
+
 .role,
 .project-stack {
   margin-top: 3px;
