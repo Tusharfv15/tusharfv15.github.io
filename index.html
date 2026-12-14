@@ -72,8 +72,8 @@
                 and syncs leads to the CRM to support data-driven marketing and loan conversion optimization.
               </p>
               <p>
-                Internal microservices use a shared Spring Boot rate limiter I wrote. Redis and Lua
-                let it check the limit and update the counter atomically, so concurrent requests
+                Internal microservices across Pice use a shared Spring Boot rate limiter I wrote.
+                Redis and Lua let it check the limit and update the counter atomically, so concurrent requests
                 can’t both claim the last available slot.
               </p>
               <p>Designed a LangGraph evaluation engine for a conversational voice ledger.</p>
